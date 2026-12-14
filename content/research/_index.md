@@ -34,7 +34,7 @@
 
   <br><br>
   
-- **“The Role of Housing Tenure: House-Price and Inflation Expectations: Evidence from the Euro Area”**
+- **“House-Price and Inflation Expectations: The Role of Housing Tenure and Local Market Beliefs”**
 
   <small>with Gabriel Arce Alfaro (Central Bank of Ireland) and Tara McIndoe-Calder (ESRI)</small>
 
@@ -42,12 +42,14 @@
   <summary>Abstract</summary>
 
   <p align="justify">
-  This paper examines how households’ housing circumstances shape the relationship between house-price and inflation expectations. Using household-level data from the ECB Consumer Expectations Survey for 11 euro-area countries, we document a positive association between one-year-ahead expected house-price growth and expected inflation. The association is stronger among renters than homeowners, while mortgagors and outright owners exhibit similar sensitivities in the pooled sample. Among mortgagors, adjustable-rate borrowers display a stronger association than fixed-rate borrowers. Expected rent growth is also positively associated with inflation expectations, and its inclusion reduces, but does not eliminate, the house-price association. We further examine whether this relationship varies with perceived accommodation-search and selling durations. We interpret these patterns through a framework in which housing tenure, contractual exposure and perceived market conditions influence the relevance and interpretation of housing-price signals. The findings are consistent with anticipated housing costs and exposure to financing conditions shaping inflation beliefs, while ownership may partly hedge future accommodation costs. Housing-related expectations therefore provide information about households’ inflation beliefs beyond the direct treatment of dwelling acquisition costs in the HICP.
+  This paper uses microdata from the ECB Consumer Expectations Survey for 11 euro-area countries to study how households' house-price expectations are reflected in their inflation expectations. Within respondents, a one-percentage-point increase in expected house-price growth is associated with a 0.16-percentage-point increase in expected inflation, far more than the weight of rents in the HICP would suggest. The strength of this link depends on two household characteristics: housing tenure and perceived local market conditions. The pass-through is about 25 per cent larger for renters than for outright owners, while mortgagors and outright owners are similar. On the supply side, it is about 37 per cent larger for households that expect to need more than a year to find comparable, affordable housing than for those expecting at most three months, particularly among renters and mortgagors. On the demand side, owners' expected selling time plays no systematic role. Households appear to read house prices as a signal of their own future housing costs: the link is strongest for those who must buy housing in the market and expect it to
+be hard to find.
+
   </p>
 
   </details>
 
-  [Draft coming soon!]
+  [Draft][]
 
 ---
 
