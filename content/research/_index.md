@@ -48,8 +48,7 @@
 
   </details>
 
-  [Draft]()
-
+  [Working paper (PDF)](/workingpaper/HPE_IE_ArceAlfaro_McIndoeCalder_Srivastava_2026.pdf)
 ---
 
 ### Work in Progress
