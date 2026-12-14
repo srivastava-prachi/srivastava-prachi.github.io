@@ -34,21 +34,11 @@
 
   <br><br>
   
-- **“House-Price and Inflation Expectations: The Role of Housing Tenure and Local Market Beliefs”**
+- **House-Price and Inflation Expectations: The Role of Housing Tenure and Local Market Beliefs**
 
-  <small>with Gabriel Arce Alfaro (Central Bank of Ireland) and Tara McIndoe-Calder (ESRI)</small>
-
-  <details>
-  <summary>Abstract</summary>
-
-  <p align="justify">
-  This paper uses microdata from the ECB Consumer Expectations Survey for 11 euro-area countries to study how households' house-price expectations are reflected in their inflation expectations. Within respondents, a one-percentage-point increase in expected house-price growth is associated with a 0.16-percentage-point increase in expected inflation, far more than the weight of rents in the HICP would suggest. The strength of this link depends on two household characteristics: housing tenure and perceived local market conditions. The pass-through is about 25 per cent larger for renters than for outright owners, while mortgagors and outright owners are similar. On the supply side, it is about 37 per cent larger for households that expect to need more than a year to find comparable, affordable housing than for those expecting at most three months, particularly among renters and mortgagors. On the demand side, owners' expected selling time plays no systematic role. Households appear to read house prices as a signal of their own future housing costs.
-
-  </p>
-
-  </details>
-
-  [Working paper (PDF)](/workingpaper/HPE_IE_ArceAlfaro_McIndoeCalder_Srivastava_2026.pdf)
+  <small>with Gabriel Arce-Alfaro and Tara McIndoe-Calder</small>
+  
+  [[PDF]](/HPE_IE_ArceAlfaro_McIndoeCalder_Srivastava_2026.pdf)
 ---
 
 ### Work in Progress
