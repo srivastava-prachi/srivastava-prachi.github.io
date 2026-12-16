@@ -34,7 +34,7 @@
 
   <br><br>
   
-- **House-Price and Inflation Expectations: The Role of Housing Tenure and Local Market Beliefs**
+- **Shelter or Asset? House-Price and Inflation Expectations in the Euro Area**
 
   <small>with Gabriel Arce-Alfaro and Tara McIndoe-Calder</small>
   
