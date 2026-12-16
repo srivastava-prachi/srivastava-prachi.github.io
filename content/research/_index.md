@@ -38,7 +38,7 @@
 
   <small>with Gabriel Arce-Alfaro and Tara McIndoe-Calder</small>
   
-  [[PDF]](https://srivastava-prachi.github.io/HPE_IE_ArceAlfaro_McIndoeCalder_Srivastava_2026.pdf)
+  [[PDF]](https://srivastava-prachi.github.io/HPE_WP_16122026.pdf)
 ---
 
 ### Work in Progress
